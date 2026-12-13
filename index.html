@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="旅の余白。京都・鎌倉・箱根・金沢・尾道・福岡をめぐる、スマホで読む日本旅のWebマガジン。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="旅の余白 | TRAVEL JOURNAL">
+  <meta property="og:description" content="週末に出かけたくなる、日本の小さな旅のアイデア。">
+  <title>旅の余白 | TRAVEL JOURNAL</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=travel-20261213-2">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="masthead">
+      <a class="brand" href="#home" aria-label="旅の余白 トップページ">
+        <span class="brand-icon" aria-hidden="true">✳</span>
+        <span class="brand-text"><strong>旅の余白<span class="brand-dot">.</span></strong><small>THE LITTLE TRAVEL JOURNAL</small></span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-label="検索を開く" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.6"></circle><path d="m16 16 4.4 4.4"></path></svg>
+        </button>
+      </div>
+    </header>
+    <div id="searchPanel" class="search-panel" hidden>
+      <label for="searchInput">行きたい場所を探す</label>
+      <div class="search-control"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="例：京都、海、街歩き…" autocomplete="off"><button id="clearSearch" type="button" aria-label="検索を消す">×</button></div>
+    </div>
+    <div class="disclosure">PR｜当サイトには広告が含まれます</div>
+    <main id="app" aria-live="polite"></main>
+    <footer class="footer"><div class="footer-mark">✳</div><div class="footer-en">The little travel journal.</div><strong>旅の余白。</strong><p>行き先よりも、そこで過ごした時間を。</p><small>© 2026 TABI NO YOHAKU · Japan</small></footer>
+    <nav class="bottom-nav" aria-label="メインメニュー">
+      <a href="#home" data-nav="home"><span aria-hidden="true">⌂</span>ホーム</a>
+      <a href="#discover" data-nav="discover"><span aria-hidden="true">◇</span>旅先</a>
+      <a href="#saved" data-nav="saved"><span aria-hidden="true">♡</span>保存</a>
+      <a href="#about" data-nav="about"><span aria-hidden="true">☷</span>ブログ</a>
+    </nav>
+  </div>
+  <script src="articles.js?v=travel-20261213-2"></script>
+  <script src="app.js?v=travel-20261213-2"></script>
+</body>
+</html>
